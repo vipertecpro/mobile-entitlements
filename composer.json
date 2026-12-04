@@ -1,6 +1,6 @@
 {
     "name": "vipertecpro/mobile-entitlements",
-    "description": "Verified App Store Server Notifications V2 and Google Play RTDN webhooks with a per-user entitlement table for Laravel.",
+    "description": "Verified App Store Server Notifications V2 and Google Play RTDN webhooks with a per-user entitlement table for Laravel. Companion to Paywalls & Purchases for NativePHP, a paid plugin.",
     "type": "library",
     "license": "MIT",
     "keywords": [
