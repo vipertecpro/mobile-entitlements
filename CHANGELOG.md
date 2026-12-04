@@ -5,6 +5,12 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-04
+
+### Changed
+
+- The composer description now names Paywalls & Purchases for NativePHP, the paid plugin this package pairs with. No code change.
+
 ## [1.0.1] - 2026-10-08
 
 Released as a new tag because Packagist freezes a published version to its first commit; the v1.0.0 tag on Packagist points at the pre-rename commit and will not update.
